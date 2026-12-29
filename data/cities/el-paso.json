@@ -1,15 +1,5 @@
 [
   {
-    "date": "2021-12-28",
-    "high_c": 14.2,
-    "low_c": 4.7,
-    "wind_speed_max_kmh": 27,
-    "wind_gusts_max_kmh": 50.8,
-    "precipitation_mm": 0.2,
-    "humidity_mean_pct": 52,
-    "uv_index_max": null
-  },
-  {
     "date": "2021-12-29",
     "high_c": 13.4,
     "low_c": 2.1,
@@ -18258,5 +18248,15 @@
     "precipitation_mm": 0,
     "humidity_mean_pct": 27,
     "uv_index_max": 4.35
+  },
+  {
+    "date": "2026-12-28",
+    "high_c": 14.5,
+    "low_c": -1.9,
+    "wind_speed_max_kmh": 18.7,
+    "wind_gusts_max_kmh": 25.6,
+    "precipitation_mm": 0,
+    "humidity_mean_pct": 27,
+    "uv_index_max": 4.3
   }
 ]
